@@ -5,7 +5,7 @@ messages as **spam** or **not spam (ham)**. The app uses a trained
 Multinomial Naive Bayes model and TF-IDF text features, with a simple
 Streamlit interface.
 
-[▶️ Watch the Demo](https://github.com/oshintathagat31-lang/SMS-Spam-Classifier/blob/main/demo.mp4)
+[▶️ Watch the Demo](https://github.com/oshintathagat31-lang/SMS-Spam-Classifier/blob/main/Demo.mp4)
 Once you open the link, click - View raw to view the video
 
 ## Features
