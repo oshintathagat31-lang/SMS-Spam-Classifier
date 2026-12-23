@@ -1,4 +1,6 @@
 # Spam Message Classifier
+[▶️ Watch the Demo](https://github.com/oshintathagat31-lang/SMS-Spam-Classifier/blob/main/demo.mp4)
+Once you open the link, click - View raw to view the video
 
 A beginner-friendly machine learning project that classifies SMS
 messages as **spam** or **not spam (ham)**. The app uses a trained
